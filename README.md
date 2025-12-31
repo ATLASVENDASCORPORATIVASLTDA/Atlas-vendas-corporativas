@@ -56,7 +56,7 @@
 
 <section id="contact" class="container">
     <h2>Contato</h2>
-    <p>Email: contato@atlasvendas.com.br</p>
+    <p>Email: atlasvendascorporativasltda@gmail.com.br</p>
     <p>Telefone: (xx) xxxx-xxxx</p>
 </section>
 
